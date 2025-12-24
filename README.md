@@ -122,3 +122,6 @@ If you’re into:
 
 ---
 
+Check this out:
+
+<img src="assets/banksters.png" alt="Alt text" width="800" height="600">
