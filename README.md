@@ -3,7 +3,7 @@
 
 # Solana Client with Leptos + Phantom Wallet 🦀⚡
 
-**Project name:** `bankster_client`
+**Project name:** `banksters_client`
 **Date:** *December 2025*
 
 ---
